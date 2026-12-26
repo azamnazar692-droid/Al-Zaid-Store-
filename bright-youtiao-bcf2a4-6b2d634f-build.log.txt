@@ -1,0 +1,113 @@
+build-image version: 0ff1f19a493fffc84b503391d4575235a5671213 (noble-new-builds)
+buildbot version: 5b9bf8f50283e2510f7cd3cac108879f6a57bb08
+Fetching cached dependencies
+Failed to fetch cache, continuing with build
+Fetching build zip file
+Starting to prepare the repo for build
+Custom publish path detected. Proceeding with the specified path: 'dist'
+Custom build command detected. Proceeding with the specified command: 'npm run build'
+Installing dependencies
+mise by @jdx – installing 1 tool
+mise ⇢ python@3.14.3  8ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 10ms
+mise ~/.config/mise/config.toml tools: python@3.14.3
+mise by @jdx – installing 1 tool
+mise ⇢ ruby@3.4.13  6ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 7ms
+mise ~/.config/mise/config.toml tools: ruby@3.4.13
+mise by @jdx – installing 1 tool
+mise ⇢ go@1.26.2  4ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 5ms
+mise ~/.config/mise/config.toml tools: go@1.26.2
+v24.24.0 is already installed.
+Now using node v24.24.0 (npm v11.21.3)
+Enabling Node.js Corepack
+No npm workspaces detected
+Installing npm packages using npm version 11.21.3
+npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+added 176 packages in 9s
+npm warn install-scripts 4 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   @google/genai@2.32.0 (preinstall: echo 'preinstall: no-op')
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm packages installed
+Successfully installed dependencies
+Detected 1 framework(s)
+"vite" at version "8.4.6"
+Starting build script
+Section completed: initializing
+​
+Netlify Build                                                 
+────────────────────────────────────────────────────────────────
+​
+❯ Version
+  @netlify/build 37.11.3
+​
+❯ Flags
+  accountId: 6b19af7faba2e997543d7d43
+  baseRelDir: true
+  buildId: 6b2d634f001bf2b714b2dcf6
+  deployId: 6b2d634f001bf2b714b2dcf8
+  serverDistDir: /tmp/server-6b2d634f001bf2b714b2dcf8
+​
+❯ Current directory
+  /opt/build/repo
+​
+❯ Config file
+  /opt/build/repo/netlify.toml
+​
+❯ Context
+  production
+​
+build.command from netlify.toml                               
+────────────────────────────────────────────────────────────────
+​
+$ npm run build
+> react-example@0.0.0 build
+> vite build
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:22:40). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 1667 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.52 kB │ gzip:  0.65 kB
+dist/assets/index-BZucPK05.css   38.95 kB │ gzip:  7.46 kB
+dist/assets/index-Cb1jl9MQ.js   292.58 kB │ gzip: 86.17 kB
+✓ built in 264ms
+​
+(build.command completed in 714ms)
+​
+Deploy site                                                   
+────────────────────────────────────────────────────────────────
+​
+Starting to deploy site from 'dist'
+Calculating files to upload
+Starting post processing
+Skipping form detection
+Post processing - header rules
+Post processing - redirect rules
+Post processing done
+Section completed: postprocessing
+18 new file(s) to upload
+0 new function(s) to upload
+Section completed: deploying
+Site deploy was successfully initiated
+​
+(Deploy site completed in 329ms)
+​
+Netlify Build Complete                                        
+────────────────────────────────────────────────────────────────
+​
+(Netlify Build completed in 1.1s)
+Caching artifacts
+Section completed: building
+Site is live ✨
+Uploading cache of size 71.9MB
+Section completed: cleanup
+Finished processing build request in 17.598s
